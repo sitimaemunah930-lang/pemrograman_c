@@ -22,7 +22,7 @@ int main() {
 
     std::cout << "Sebelum: " << teks << '\n';
     std::size_t jumlah = gantiSemua(teks, "sate", "satay");
-    std::cout << "sesudah: " << teks << '\n';
+    std::cout << "setelah: " << teks << '\n';
     std::cout << "Jumlah penggantian: " << jumlah << '\n';
 
     std::size_t pos = teks.find("satay");
