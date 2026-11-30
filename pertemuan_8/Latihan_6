@@ -28,7 +28,7 @@ int main() {
     std::cout << "strstr('string') -> " << (kata ? kata : "tidak ada") << '\n';
     char buffer[128];
     std::sprintf(buffer, sizeof(buffer), " %s, %s", salinan, gelar);
-    std::cout << "snprintf: " << buffer << '\n';
+    std::cout << "snprintf : " << buffer << '\n';
 
     return 0;
 }
