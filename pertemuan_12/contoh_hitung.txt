@@ -1,0 +1,3 @@
+Pemrograman C++ itu menyenangkan
+File 10 memungkin data disimpan
+Selesai

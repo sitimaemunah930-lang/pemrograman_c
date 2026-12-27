@@ -1,0 +1,3 @@
+Budi; 85
+Rata; 90
+Andi; 78
