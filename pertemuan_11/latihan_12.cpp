@@ -1,0 +1,27 @@
+#include<iostream>
+#include<string>
+
+struct mahasiswa {
+	std::string nama;
+	int nilai[5];
+};
+
+double rataRata(const mahasiswa& m) {
+	int total = 0;
+	for (int i = 0; i < 5; ++i) {
+		total += m.nilai[i];
+	}
+	return static_cast<double>(total) / 5;
+}
+
+int main() {
+	mahasiswa m{"Budi", {80, 85, 90, 75, 95}};
+	
+	std::cout << "Nilai " << m.nama << ": ";
+	for (int i = 0; i < 5; ++i) {
+		std::cout << m.nilai[i] << ' ';
+	}
+	std::cout << "\nRata-rata: " << rataRata(m) << '\n';
+	
+	return 0;
+}
